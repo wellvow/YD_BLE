@@ -1,0 +1,10 @@
+{
+  "product": "YD_BLE",
+  "chip": "YC1166",
+  "version": "1.0.0",
+  "firmwareVersion": 100,
+  "binUrl": "",
+  "size": 0,
+  "force": false,
+  "releaseNote": "First OTA test firmware"
+}
