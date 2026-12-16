@@ -1,0 +1,13 @@
+{
+  "product": "WRGlow",
+  "chip": "YC1166-M",
+  "version": "1.3.26",
+  "firmwareVersion": "1.3.26",
+  "binUrl": "https://raw.githubusercontent.com/wellvow/YD_BLE/main/wrglow/releases/1.3.26-yc1166m-256k-newremote/fw_v1.3.26.dat",
+  "size": 172872,
+  "force": false,
+  "channel": "development-test",
+  "compatibleProfile": "256KB Flash; settings 0x3F000; new remote key table captured 2026-12-16",
+  "releaseNote": "1.3.26测试版：优化华为蓝牙连接，更新新遥控24键；上电20秒内先OFF，长按100% 3秒对码、Flash IV 3秒清码。适用于256KB Flash及新遥控器配置。升级后MAC和配对数据保持尚未完成实测。",
+  "sha256": "0bb88352a5d436b00ab15adf173e08be9a88ee92969af283e9f2c32b979ff08a"
+}
